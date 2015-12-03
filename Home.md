@@ -1,5 +1,3 @@
 # Welcome to the BuskerTracker wiki!
 
-## Design docs
-
-Classes
+[[Proposed Classes|Classes]]
