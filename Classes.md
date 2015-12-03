@@ -7,16 +7,21 @@ Proposed classes used to generate Rails scaffolding
 * description
 * image_id
 
-## performance
-* start_date_time
-* end_date_time
-* amplified
-* busker_id
-* user_id
+## location
+* name
+* description
 
 ## user
 * name
 * email
+
+## performance
+* start_date
+* end_date
+* amplified
+* busker_id
+* user_id
+* location_id
 
 ## performance_rating
 * liked
