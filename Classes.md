@@ -6,6 +6,9 @@ Proposed classes used to generate Rails scaffolding
 * name
 * description
 * image_id
+* www
+* facebook
+* twitter
 
 ## location
 * name
