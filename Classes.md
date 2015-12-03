@@ -1,24 +1,24 @@
-# Design
+# Classes
 
-## Proposed classes
+Proposed classes used to generate Rails scaffolding
 
-### busker
+## busker
 * name
 * description
 * image_id
 
-### performance
+## performance
 * start_date_time
 * end_date_time
 * amplified
 * busker_id
 * user_id
 
-### user
+## user
 * name
 * email
 
-### performance_rating
+## performance_rating
 * liked
 * comment
 * performance_id
