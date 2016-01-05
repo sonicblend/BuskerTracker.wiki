@@ -11,6 +11,7 @@ Performance duration could later be approximated by examining the log.
 ### Event
 * occurred_at: datetime
 * busker: busker_id
+* status: is_present / setting_up / start / in_progress / end
 * amplified: boolean
 * emotion: integer
-* comments: text
+* comment: text
