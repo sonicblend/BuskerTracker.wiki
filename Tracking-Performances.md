@@ -11,7 +11,14 @@ Performance duration could later be approximated by examining the log.
 ### Event
 * occurred_at: datetime
 * busker: busker_id
-* status: is_present / setting_up / start / in_progress / end
+* status: integer (enum)
 * amplified: boolean
-* emotion: integer
-* comment: text
+* emotion: enum
+* comment: integer (enum)
+
+## Enumerated types
+### status
+* is_present, setting_up, start, in_progress, end
+
+### emotion
+*  happy, sad, angry
